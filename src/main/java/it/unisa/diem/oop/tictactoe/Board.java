@@ -44,6 +44,8 @@ public class Board {
      */
     public Board() {
         cell=new int[SIZE];
+        int cell2 = 10;
+        int prova2 = 20;
         for(int i=0; i<SIZE; i++)
             cell[i]=CELL_NONE;
         next=CELL_X;
